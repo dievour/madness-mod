@@ -1,0 +1,64 @@
+{
+  "id": "madness-mod",
+  "name": "Madness",
+  "version_f1": null,
+  "version_f2": "1.0.0",
+  "min_manager_version": "1.0.0",
+  "author": ["darllanbr", "MilesH"],
+  "contributors": [],
+  "contact": "https://github.com/dievour/madness-mod",
+  "description": "Madness Mod for Resident Evil Outbreak FILE #2.",
+  "tags": ["stage"],
+  "games": [
+    {
+      "game_id": "re_outbreak_f2",
+      "supported_regions": ["NTSC-J"],
+      "crc_f2": "59DF8F8B"
+    }
+  ],
+  "releases_f2": [
+    {
+      "version": "1.0.0",
+      "released_at": "2026-04-26T00:00:00Z",
+      "changelog": [
+        "Initial release of Madness Mod for Resident Evil Outbreak File #2.",
+        "Co-op focused design — recommended to play with others.",
+        "Difficulty overhaul targeting experienced players familiar with vanilla mechanics.",
+        "Custom areas and environments across multiple scenarios.",
+        "95% of enemies either do not respawn or have significantly delayed respawn timers.",
+        "New triggers, portals, and door logic across custom areas.",
+        "Desperate Times: Required file added to Marvin's desk in the Main Hall.",
+        "Desperate Times: Silent toxic gas added to rooftop stairs, compensated with additional Anti-Virus items.",
+        "Desperate Times: Fire hazard present in Control Room panel area — run past it.",
+        "End of the Road: NPC Linda will remain stationary after being helped — this is intentional.",
+        "Landmines added to scenarios beyond End of the Road.",
+        "David's 4th knife hit deals significantly increased damage to locked doors.",
+        "Character Personal Items and extra starting items adjusted across the roster.",
+        "Alyssa: Personal Item adjusted — she is not a master of unlocking in Wild Things."
+      ],
+      "archives": [
+        {
+          "filename": "madness-mod-f2-v1.0.0-exec.zip",
+          "description": "ELF executable and core game folders",
+          "download_url": "https://github.com/dievour/madness-mod/releases/download/v1.0.0-f2/madness-mod-f2-v1.0.0-exec.zip",
+          "file_size_bytes": 1579785216,
+          "sha256": "FFC5DAC06A5D6D1C5AB9B87B7FD9E723F231D597A36ABE032FB3935EB3BDCCA9"
+        },
+        {
+          "filename": "madness-mod-f2-v1.0.0-netbio00.zip",
+          "description": "NETBIO00.DAT game data archive",
+          "download_url": "https://github.com/dievour/madness-mod/releases/download/v1.0.0-f2/madness-mod-f2-v1.0.0-netbio00.zip",
+          "file_size_bytes": 582057984,
+          "sha256": "C30A752D6F67DB45229F54C0D5DC16554127687CD6B20B6B985E6684C1A76CEC"
+        },
+        {
+          "filename": "madness-mod-f2-v1.0.0-netbio01.zip",
+          "description": "NETBIO01.DAT game data archive",
+          "download_url": "https://github.com/dievour/madness-mod/releases/download/v1.0.0-f2/madness-mod-f2-v1.0.0-netbio01.zip",
+          "file_size_bytes": 1202765824,
+          "sha256": "89F36419854E0288ADF14DBDFB43D3C03F0EFAA9FD5AC0433949C3B1BAD72915"
+        }
+      ]
+    }
+  ]
+}
